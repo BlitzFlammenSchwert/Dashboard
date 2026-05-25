@@ -1,0 +1,16 @@
+# ==========================================
+# Archivos que Git NO debe subir a GitHub
+# ==========================================
+
+# 1. Caché de Python 
+# Python crea estos archivos para leer el código más rápido.
+__pycache__/
+
+# 2. Entornos virtuales 
+# Carpetas pesadas donde se instalan librerías.
+venv/
+env/
+
+# 3. Variables secretas
+# Para que nunca se suban contraseñas a internet.
+.env
